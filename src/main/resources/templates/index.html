@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User Management</title>
+</head>
+<body>
+<h1>User Management</h1>
+
+<!-- Register Form -->
+<h2>Register</h2>
+<form th:action="@{/api/auth/register}" method="post" enctype="multipart/form-data">
+    <input type="text" name="name" placeholder="Name"><br>
+    <input type="email" name="email" placeholder="Email"><br>
+    <input type="password" name="password" placeholder="Password"><br>
+    <input type="text" name="phoneNumber" placeholder="Phone Number"><br>
+    <select name="role">
+        <option value="STUDENT">STUDENT</option>
+        <option value="LECTURER">LECTURER</option>
+        <option value="SUPERADMIN">SUPERADMIN</option>
+    </select><br>
+    <input type="file" name="imageFile"><br>
+    <button type="submit">Register</button>
+</form>
+
+<!-- You can add Login, Update, Delete similarly -->
+</body>
+</html>
